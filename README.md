@@ -1,21 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1055,50:7597de,100:f7b2d9&height=220&section=header&text=BoBoQs&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20tools%20%C2%B7%20Automation%20%C2%B7%20Self-hosting&descAlignY=58&descSize=18" width="100%" alt="BoBoQs" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=BoBoQs&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%C2%B7%20Tools%20%C2%B7%20Experiments&descAlignY=58&descSize=18" width="100%" alt="BoBoQs" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=B388FF&center=true&vCenter=true&width=640&lines=%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E8%84%9A%E6%9C%AC%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E8%87%AA%E5%B7%B1;Building+small+tools+that+run+themselves;Free+first%2C+self-hosted+when+it+makes+sense" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7FD1E8&center=true&vCenter=true&width=640&lines=Building+small+tools+that+run+themselves;Automate+the+boring+stuff" alt="typing" />
 
 </div>
 
-## 你好，我是 BoBo 👋
+## Hello 👋
 
-平时折腾 AI 工具、自动化脚本和自建服务，信奉一条：**能自动跑的，就不手动点；能免费自建的，就不花钱订阅。**
+I build small automation tools and experiment with AI workflows.
 
-- 🤖 日常和各类 AI 智能体协作干活，喜欢把流程做成不用人盯的系统
-- 🖥️ 维护自己的几台服务器和自建服务
-- 🛠️ 写小工具解决真问题，手机上也能跑通全流程才算做完
-- 🎨 对界面质感挑剔：微立体拟物、液态玻璃、弹簧动效
+- 🤖 AI-assisted development and agent workflows
+- 🛠️ Scripts, bots and little utilities
+- 🎨 UI details and motion design
 
-## 常用工具
+## Tools
 
 <div align="center">
 
@@ -28,28 +27,19 @@
 
 </div>
 
-## 在折腾的
-
-| 项目 | 是什么 |
-| --- | --- |
-| [aggregator](https://github.com/BoBoQs/aggregator) | 自动化聚合工具 |
-| 简历助手 | 安卓端岗位与简历匹配工具，迭代中 |
-| 自建服务群 | 跑在自己的机器上的小服务 |
-
-## 数据
+## Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BoBoQs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=b388ff&icon_color=f7b2d9&text_color=c9d1d9" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BoBoQs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=b388ff&text_color=c9d1d9" alt="languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BoBoQs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7fd1e8&icon_color=7fd1e8&text_color=c9d1d9" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BoBoQs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7fd1e8&text_color=c9d1d9" alt="languages" />
 
-<img src="https://streak-stats.demolab.com/?user=BoBoQs&theme=tokyonight&hide_border=true&background=0d1117&ring=b388ff&fire=f7b2d9&currStreakLabel=b388ff" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=BoBoQs&theme=tokyonight&hide_border=true&background=0d1117&ring=7fd1e8&fire=7fd1e8&currStreakLabel=7fd1e8" alt="streak" />
 
 </div>
 
 <div align="center">
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f7b2d9,50:7597de,100:2b1055&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
